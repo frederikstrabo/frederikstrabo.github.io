@@ -3,6 +3,10 @@ permalink: /outreach/
 title: "Outreach"
 ---
 
+### [PERC Report - The Roadless Rule and Wildfire Management](https://www.perc.org/2026/09/21/the-roadless-rule-and-wildfire-management/)
+
+*Property Environment Research Center (PERC), with Sara Sutherland - Sept. 2026*
+
 ### [PERC Report - Beyond Wildfire Suppression](https://perc.org/2026/05/07/beyond-wildfire-suppression/)
 
 *Property Environment Research Center (PERC), with Matthew Reimer - May 2026*
