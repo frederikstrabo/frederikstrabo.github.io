@@ -12,6 +12,8 @@ title: "Teaching"
 University of Alberta Course Catalogue · [FOREC 345](https://apps.ualberta.ca/catalogue/course/forec/345) · [FOREC 645](https://apps.ualberta.ca/catalogue/course/forec/645)
 
 > “Forest management isn't rocket science. It is much more complicated than that.”
+>
+> — Fred Bunnell
 
 This course introduces economic tools for managing forests that provide multiple benefits over long time horizons. Students use opportunity cost and marginal analysis to evaluate management trade-offs and examine how market failures shape forest management. They apply discounting to forest investments and harvest timing, study how timber markets, harvest regulation, and international trade influence decisions, and learn how to value benefits such as recreation and biodiversity. The course concludes by applying these tools to decisions under wildfire risk and a changing climate.
 
@@ -22,6 +24,8 @@ This course introduces economic tools for managing forests that provide multiple
 University of Alberta Course Catalogue · [FOREC 473](https://apps.ualberta.ca/catalogue/course/forec/473) · [FOREC 673](https://apps.ualberta.ca/catalogue/course/forec/673)
 
 > “For every complex problem there is an answer that is clear, simple, and wrong.”
+>
+> — H. L. Mencken
 
 This course examines why forest policies arise, how they evolve, and how we evaluate them. It begins with the fundamentals of policy analysis, including policy objectives, market failures and externalities, and the rationale for government intervention. Students compare the strengths and weaknesses of different types of policy instruments and consider when each is suited to achieving policy objectives. The course then traces the history of Canadian forest policy and examines how forests are governed today, with emphasis on Crown tenure systems. Students apply these concepts to policy challenges in Canada and elsewhere, including wildfire management, payments for ecosystem services, deforestation, and climate adaptation.
 
