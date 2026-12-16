@@ -17,7 +17,7 @@ University of Alberta Course Catalogue · [FOREC 345](https://apps.ualberta.ca/c
 
 This course introduces economic tools for managing forests that provide multiple benefits over long time horizons. Students use opportunity cost and marginal analysis to evaluate management trade-offs and examine how market failures shape forest management. They apply discounting to forest investments and harvest timing, study how timber markets, harvest regulation, and international trade influence decisions, and learn how to value benefits such as recreation and biodiversity. The course concludes by applying these tools to decisions under wildfire risk and a changing climate.
 
-
+[Fall 2026 class photo](/images/forec345_fall_2026.jpg)
 
 ### Forest Policy (FOREC 473/673) — Fall 2026
 
