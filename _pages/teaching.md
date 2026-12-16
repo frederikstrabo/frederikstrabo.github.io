@@ -9,11 +9,13 @@ title: "Teaching"
 
 ### Economics of Forestry (FOREC 345/645) — Fall 2026
 
-This course applies economic principles to forest management decisions. Topics include timber harvest timing, sustained yield, the valuation of forests beyond timber, and how wildfire risk affects decisions about harvesting, thinning, and fuel management.
+This course introduces economic tools for managing forests that provide multiple benefits over long time horizons. Students use opportunity cost and marginal analysis to evaluate management trade-offs and examine how market failures shape forest management. They apply discounting to forest investments and harvest timing, study how timber markets, harvest regulation, and international trade influence decisions, and learn how to value benefits such as recreation and biodiversity. The course concludes by applying these tools to decisions under wildfire risk and a changing climate.
+
+
 
 ### Forest Policy (FOREC 473/673) — Fall 2026
 
-This course examines how forest policies and institutions shape forest management in Canada and elsewhere. Students study forest tenure, timber harvest regulation, conservation, and wildfire management, and apply economic reasoning to compare policy alternatives.
+This course examines why forest policies arise, how they evolve, and how we evaluate them. It begins with the fundamentals of policy analysis, including policy objectives, market failures and externalities, and the rationale for government intervention. Students compare the strengths and weaknesses of different types of policy instruments and consider when each is suited to achieving policy objectives. The course then traces the history of Canadian forest policy and examines how forests are governed today, with emphasis on Crown tenure systems. Students apply these concepts to policy challenges in Canada and elsewhere, including wildfire management, payments for ecosystem services, deforestation, and climate adaptation.
 
 ## University of California, Davis
 
