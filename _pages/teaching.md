@@ -29,6 +29,8 @@ University of Alberta Course Catalogue · [FOREC 473](https://apps.ualberta.ca/c
 
 This course examines why forest policies arise, how they evolve, and how we evaluate them. It begins with the fundamentals of policy analysis, including policy objectives, market failures and externalities, and the rationale for government intervention. Students compare the strengths and weaknesses of different types of policy instruments and consider when each is suited to achieving policy objectives. The course then traces the history of Canadian forest policy and examines how forests are governed today, with emphasis on Crown tenure systems. Students apply these concepts to policy challenges in Canada and elsewhere, including wildfire management, payments for ecosystem services, deforestation, and climate adaptation.
 
+[Fall 2026 class photo](/images/forec373_fall_2026.jpg)
+
 ## University of California, Davis
 
 *Teaching Assistant, Department of Agricultural & Resource Economics*
